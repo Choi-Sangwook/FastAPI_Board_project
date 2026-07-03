@@ -26,9 +26,10 @@ fastapi_board_mysql_project/
 │  └─ routers/
 │     ├─ auth.py
 │     └─ boards.py
-├─ .env.example
+├─ .env
 ├─ .gitignore
 ├─ mysql_init.sql
+├─ README.md
 ├─ requirements.txt
 └─ run_server.bat
 ```
